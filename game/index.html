@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern of the Ninth Tide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230d3350%27/%3E%3Ccircle cx=%2716%27 cy=%2713%27 r=%276%27 fill=%27%23ffd76a%27/%3E%3Cpath d=%27M4 24q6-5 12 0t12 0%27 stroke=%27%236fc3df%27 stroke-width=%273%27 fill=%27none%27/%3E%3C/svg%3E">
+<meta name="description" content="A roguelike deckbuilder: keep the lighthouse lit, chart a branching course through the drowned coast, and play tide-cards against the things the ninth tide brings in.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #04121f; }
+  #game { position: fixed; inset: 0; display: block; touch-action: none; outline: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="0" aria-label="Lantern of the Ninth Tide: a roguelike deckbuilder. Click a card to play it, click an enemy to aim targeted cards, press Space or E to end your turn, H for help, M to mute. Chart a course on the map and keep the lantern lit."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

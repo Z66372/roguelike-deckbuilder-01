@@ -46,7 +46,7 @@ with WebAudio (surf, card paper, lantern glass, a distant bell).
   damage, shield, hex, charge), so Block is a decision, not a guess.
 - **Statuses** — Vulnerable (+50% damage taken), Weak (−25% dealt), Frail
   (−25% Block), Poison (ticks, then fades), Strength and Regen.
-- **28 tide-cards** — attacks, skills and powers, each with an upgraded
+- **30 tide-cards** — attacks, skills and powers, each with an upgraded
   printing; pick 1 of 3 after every fight, upgrade at rest coves, buy and
   remove cards at the stall.
 - **10 enemies** — from the Brine Imp to the elite Bell Diver and Storm
@@ -63,7 +63,7 @@ with WebAudio (surf, card paper, lantern glass, a distant bell).
 - `game/src/main.js` — screens (title, chart, combat, reward, rest, shop,
   event, treasure, victory/defeat), input, persistence, and the deterministic
   `?shot=` staging the screenshots use.
-- `game/src/cards.js` — the 28-card pool as data, upgraded forms, reward rolls.
+- `game/src/cards.js` — the 30-card pool as data, upgraded forms, reward rolls.
 - `game/src/enemies.js` — the 10 enemies, encounter tables, intent labels.
 - `game/src/map.js` — seeded RNG, the 13-floor branching chart, relics, events.
 - `game/src/combat.js` — turn rules: energy, piles, statuses, enemy intents.

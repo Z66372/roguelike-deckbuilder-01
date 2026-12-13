@@ -1,4 +1,4 @@
-// The tide-card pool: 28 original cards (attack / skill / power), each with an
+// The tide-card pool: 30 original cards (attack / skill / power), each with an
 // upgraded form. Effects are plain data the combat engine interprets:
 //   dmg (+hits)   damage to the target (or every enemy when target is 'all')
 //   block         block gained      draw / energy   cards drawn / energy gained
